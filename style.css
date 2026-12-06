@@ -1,0 +1,100 @@
+ * {
+   margin: 0;
+   padding: 0;
+   font-family: Arial, Helvetica, sans-serif;
+   box-sizing: border-box;
+ }
+
+ .container {
+   width: 100%;
+   max-width: 1024px;
+   margin: 0 auto;
+   padding: 20px 20px 40px 20px;
+ }
+
+ .title {
+   text-transform: uppercase;
+ }
+
+ .title,
+ .sub-title {
+   margin-bottom: 40px;
+   text-align: center;
+ }
+
+ .section {
+   margin-bottom: 40px;
+ }
+
+ .image-block {
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+   gap: 40px;
+ }
+
+ .main-img {
+   width: 100%;
+   max-width: 640px;
+   height: auto;
+ }
+
+ .text-block {
+   width: 100%;
+ }
+
+ .text {
+   margin-bottom: 20px;
+ }
+
+ .list-title {
+   margin-bottom: 20px;
+ }
+
+ .list {
+   margin-left: 40px;
+   margin-bottom: 20px;
+ }
+
+ .teacher {
+   display: block;
+ }
+
+ .table-wrap {
+   overflow-x: auto;
+ }
+
+ .table {
+   width: 800px;
+   border-collapse: collapse;
+   border: 2px solid black;
+ }
+
+ .col {
+   padding: 7px;
+   border: 1px solid black;
+ }
+
+ @media screen and (min-width: 540px) {
+  
+   .teacher {
+     display: none;
+   }
+
+ }
+
+ @media screen and (min-width: 1024px) {
+
+   .main-img {
+     max-width: 420px;
+   }
+
+   .image-block {
+     margin-bottom: 40px;
+   }
+
+   .text-block {
+     width: 520px;
+   }
+
+ }
